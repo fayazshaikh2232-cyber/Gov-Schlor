@@ -1,0 +1,17 @@
+.DS_Store
+Thumbs.db
+
+# Python
+backend/venv/
+backend/__pycache__/
+backend/*.pyc
+
+# Node / Next.js
+frontend/node_modules/
+frontend/.next/
+frontend/.turbo/
+
+# Env files
+*.env
+*.env.local
+frontend/.env.local

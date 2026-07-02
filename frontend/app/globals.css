@@ -1,0 +1,33 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  /* Dark gradient theme — minimalist tokens */
+  --background: 222 47% 6%;
+  --foreground: 210 20% 92%;
+  --card: 222 40% 10%;
+  --card-foreground: 210 20% 92%;
+  --primary: 263 70% 58%;
+  --primary-foreground: 210 40% 98%;
+  --muted: 222 30% 16%;
+  --muted-foreground: 215 16% 58%;
+  --border: 222 25% 22%;
+  --ring: 263 70% 58%;
+  --popover: 222 40% 12%;
+  --popover-foreground: 210 20% 92%;
+}
+
+* {
+  @apply border-border;
+}
+
+body {
+  @apply min-h-screen text-foreground antialiased;
+  background-color: hsl(var(--background));
+  background-image:
+    radial-gradient(ellipse 120% 80% at 0% -20%, hsl(263 45% 22% / 0.45), transparent 55%),
+    radial-gradient(ellipse 90% 60% at 100% 0%, hsl(220 60% 18% / 0.35), transparent 50%),
+    linear-gradient(165deg, hsl(222 47% 5%) 0%, hsl(250 35% 9%) 42%, hsl(220 45% 7%) 100%);
+  background-attachment: fixed;
+}

@@ -1,0 +1,98 @@
+[
+  {
+    "id": "nsp-merit",
+    "name": "National Scholarship Portal - Merit Scheme",
+    "provider": "Government of India",
+    "description": "Merit-based support for undergraduate and postgraduate students from low-income households.",
+    "min_gpa": 7.5,
+    "max_income": 800000,
+    "allowed_categories": ["General", "OBC", "SC", "ST"],
+    "allowed_genders": ["Male", "Female", "Other"],
+    "allowed_degrees": ["UG", "PG"],
+    "link": "https://scholarships.gov.in/"
+  },
+  {
+    "id": "pmss-defence",
+    "name": "Prime Minister's Scholarship Scheme (PMSS)",
+    "provider": "Kendriya Sainik Board",
+    "description": "Scholarship for wards of ex-servicemen and ex-coast guard personnel pursuing professional courses.",
+    "min_gpa": 6.5,
+    "max_income": 1000000,
+    "allowed_categories": ["General", "OBC", "SC", "ST"],
+    "allowed_genders": ["Male", "Female", "Other"],
+    "allowed_degrees": ["UG"],
+    "link": "https://ksb.gov.in/"
+  },
+  {
+    "id": "post-matric-sc",
+    "name": "Post Matric Scholarship for SC Students",
+    "provider": "Ministry of Social Justice",
+    "description": "Financial support for SC students in post-matric and higher education.",
+    "min_gpa": 5.5,
+    "max_income": 250000,
+    "allowed_categories": ["SC"],
+    "allowed_genders": ["Male", "Female", "Other"],
+    "allowed_degrees": ["UG", "PG", "PhD"],
+    "link": "https://socialjustice.gov.in/"
+  },
+  {
+    "id": "top-class-st",
+    "name": "Top Class Education Scheme for ST Students",
+    "provider": "Ministry of Tribal Affairs",
+    "description": "Supports ST students in high-quality institutions with tuition and living expenses.",
+    "min_gpa": 7.0,
+    "max_income": 600000,
+    "allowed_categories": ["ST"],
+    "allowed_genders": ["Male", "Female", "Other"],
+    "allowed_degrees": ["UG", "PG"],
+    "link": "https://tribal.nic.in/"
+  },
+  {
+    "id": "obc-merit",
+    "name": "National Fellowship for OBC Students",
+    "provider": "Ministry of Social Justice",
+    "description": "Fellowship for OBC students pursuing MPhil/PhD studies.",
+    "min_gpa": 7.2,
+    "max_income": 800000,
+    "allowed_categories": ["OBC"],
+    "allowed_genders": ["Male", "Female", "Other"],
+    "allowed_degrees": ["PhD"],
+    "link": "https://socialjustice.gov.in/"
+  },
+  {
+    "id": "aiu-fulbright",
+    "name": "Fulbright-Nehru Master's Fellowship",
+    "provider": "USIEF",
+    "description": "Prestigious fellowship for Indian students seeking master's study in the United States.",
+    "min_gpa": 8.0,
+    "max_income": 1500000,
+    "allowed_categories": ["General", "OBC", "SC", "ST"],
+    "allowed_genders": ["Male", "Female", "Other"],
+    "allowed_degrees": ["PG"],
+    "link": "https://www.usief.org.in/"
+  },
+  {
+    "id": "begum-hazrat",
+    "name": "Begum Hazrat Mahal Scholarship",
+    "provider": "Maulana Azad Education Foundation",
+    "description": "Scholarship for minority girls in school and higher education pathways.",
+    "min_gpa": 6.0,
+    "max_income": 200000,
+    "allowed_categories": ["General", "OBC", "SC", "ST"],
+    "allowed_genders": ["Female"],
+    "allowed_degrees": ["UG"],
+    "link": "https://maef.nic.in/"
+  },
+  {
+    "id": "inspire",
+    "name": "INSPIRE Scholarship for Higher Education",
+    "provider": "Department of Science and Technology",
+    "description": "Merit scholarship for students pursuing natural and basic sciences.",
+    "min_gpa": 8.5,
+    "max_income": 1200000,
+    "allowed_categories": ["General", "OBC", "SC", "ST"],
+    "allowed_genders": ["Male", "Female", "Other"],
+    "allowed_degrees": ["UG", "PG"],
+    "link": "https://www.online-inspire.gov.in/"
+  }
+]
